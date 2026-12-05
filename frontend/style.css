@@ -1,0 +1,149 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fff1c9, #fce0ed);
+    color: #39345d;
+    text-align: center;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+header {
+    background: #e8e2ff;
+    padding: 35px 15px;
+    border-radius: 25px;
+}
+
+header h1 {
+    font-size: 38px;
+    color: #7056d9;
+}
+
+header p {
+    font-size: 20px;
+}
+
+header span {
+    color: #776b91;
+}
+
+main {
+    padding: 30px 0;
+}
+
+.games {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.game-card {
+    padding: 25px 15px;
+    border-radius: 22px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.game-card:hover {
+    transform: translateY(-6px);
+}
+
+.game-card div {
+    font-size: 65px;
+}
+
+.game-card h3 {
+    font-size: 23px;
+}
+
+.game-card p {
+    color: #655f78;
+}
+
+.memory {
+    background: #e5ddff;
+}
+
+.math {
+    background: #fff0bd;
+}
+
+.alphabet {
+    background: #d7f5e9;
+}
+
+button {
+    border: none;
+    padding: 12px 22px;
+    border-radius: 15px;
+    background: #7056d9;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5039ae;
+}
+
+#game-area {
+    margin-top: 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 22px;
+}
+
+.hidden {
+    display: none;
+}
+
+.back {
+    background: #ff82a9;
+}
+
+#game-content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.choice {
+    min-width: 75px;
+    min-height: 70px;
+    font-size: 30px;
+    background: #e8e2ff;
+    color: #39345d;
+    border: 2px solid #c8baff;
+}
+
+#feedback {
+    font-size: 20px;
+    font-weight: bold;
+    color: #7056d9;
+}
+
+footer {
+    padding: 25px;
+    color: #776b91;
+}
+
+@media (max-width: 650px) {
+    .games {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+

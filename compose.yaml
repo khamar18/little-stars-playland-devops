@@ -1,0 +1,43 @@
+---
+services:
+  frontend:
+    container_name: kids_game
+    image: nginx:alpine
+    ports:
+      - "1110:80"
+    networks:
+      - kids-network
+    volumes:
+      - ./frontend:/usr/share/nginx/html:ro          
+
+  backend:
+    container_name: kids_backend
+    image: kids-backend:v2
+    ports:
+      - "1112:5000"
+    networks:
+      - kids-network  
+    depends_on:
+      - database  
+
+  database:
+    container_name: kids-mysql
+    image: mysql:8.0
+    ports:
+      - "1113:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: devops
+      MYSQL_DATABASE: kids_game      
+    networks:
+      - kids-network
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+
+networks:
+  kids-network:
+    external: true
+volumes:
+  mysql_data:
+    external: true  
+

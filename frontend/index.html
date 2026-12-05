@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Stars Playland</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🌈 Little Stars Playland</h1>
+        <p>Play, Learn and Smile!</p>
+        <span>A happy place for kids aged 3-5</span>
+    </header>
+
+    <main>
+        <h2>What shall we play today?</h2>
+
+        <div class="games">
+            <div class="game-card memory" onclick="startGame('memory')">
+                <div>🧠</div>
+                <h3>Memory Match</h3>
+                <p>Find matching animals!</p>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card math" onclick="startGame('math')">
+                <div>🔢</div>
+                <h3>Number Picnic</h3>
+                <p>Count the apples!</p>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card alphabet" onclick="startGame('alphabet')">
+                <div>🔤</div>
+                <h3>ABC Garden</h3>
+                <p>Learn your letters!</p>
+                <button>Play Now</button>
+            </div>
+        </div>
+
+        <section id="game-area" class="hidden">
+            <button class="back" onclick="goHome()">← Back</button>
+            <h2 id="game-title"></h2>
+            <p id="question"></p>
+            <div id="game-content"></div>
+            <p id="feedback"></p>
+        </section>
+    </main>
+
+    <footer>⭐ Made with love for little learners ⭐</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
